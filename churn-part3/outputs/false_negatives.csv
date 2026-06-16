@@ -1,0 +1,6 @@
+customer_id,snapshot_date_x,recency_days,frequency,monetary_value,avg_order_value,return_rate,discount_usage_rate,categories_bought,ticket_count,unresolved_tickets,avg_satisfaction,total_sessions,days_since_last_session,campaign_count,campaign_open_rate,campaign_conversion_rate,membership_tier,age,tenure_days,churned,snapshot_date_y,churn_prob,predicted
+CUST00872,2024-06-30,45,11,998.28,90.75,0.273,0.455,5,3,0,5.0,30,138,5,0.4,0.2,Platinum,28.0,704,1,2024-06-30,0.017846751161282048,0
+CUST01505,2024-06-30,51,6,688.59,114.76,0.167,0.667,4,3,0,3.67,22,82,4,0.75,0.25,Gold,40.0,186,1,2024-06-30,0.019215704568206142,0
+CUST01156,2024-06-30,27,9,1053.2,117.02,0.111,0.111,5,1,1,,23,106,1,0.0,0.0,Platinum,,869,1,2024-06-30,0.020481711661863543,0
+CUST00186,2024-06-30,12,2,369.54,184.77,0.5,0.0,2,1,0,3.0,13,64,4,0.25,0.0,Silver,45.0,541,1,2024-06-30,0.026842807215408125,0
+CUST01602,2024-06-30,22,14,1710.85,122.2,0.143,0.571,5,2,0,4.0,39,177,5,0.6,0.2,Platinum,,591,1,2024-06-30,0.03001110867573024,0
